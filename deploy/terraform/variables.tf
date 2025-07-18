@@ -34,3 +34,8 @@ variable "low_res_bucket" {
 variable "high_res_bucket" {
     type = string
 }
+
+variable "app_service_account" {
+    type = string
+    default = "media-search-sa"
+}
