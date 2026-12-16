@@ -49,3 +49,7 @@ consolidate_backend.sh
 reorganize_consolidated.sh
 reorganize_project.sh
 
+
+# Local environment configs hold real project settings and, in the past, an API
+# key. Only .env.toml and the example_ templates belong in version control.
+.env.*.toml
